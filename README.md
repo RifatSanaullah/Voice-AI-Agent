@@ -1,4 +1,4 @@
-# FastAPI ML Application with Twilio, Amazon Polly, Amazon Transcribe, and OpenAI
+# FastAPI Voice ML Application with Twilio, Amazon Polly, Amazon Transcribe, and OpenAI
 
 ## Overview
 
